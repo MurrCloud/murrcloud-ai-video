@@ -1,4 +1,4 @@
-FROM postgres:17-bookworm AS pgtools
+FROM postgres:19-bookworm AS pgtools
 
 FROM python:3.12-slim-bookworm AS base
 
