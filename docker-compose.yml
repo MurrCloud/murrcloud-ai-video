@@ -108,7 +108,7 @@ services:
         max-file: "3"
 
   postgres:
-    image: postgres:17-bookworm
+    image: postgres:19-bookworm
     user: "999:999"
     restart: unless-stopped
     read_only: true
