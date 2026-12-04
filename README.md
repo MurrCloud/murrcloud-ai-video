@@ -152,6 +152,9 @@ production requires HTTPS and its own reviewed configuration.
 
 ## Create your first project
 
+Use [The Platform Lantern](docs/examples/platform-lantern.md) for a copyable
+15-second script and three-scene storyboard.
+
 1. Choose **Plan a video** in the sidebar.
 2. Enter a project name and a prompt/full script, or import a DOCX file up to
    **5 MiB**. Set the target duration, language, style, audience, model, and budget.
